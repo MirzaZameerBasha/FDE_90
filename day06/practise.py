@@ -53,3 +53,41 @@ print("Line 1\nLine 2\nLine 3")
 print("A","\tB","\tC","\nD", "\tE", "\tF","\nG", "\tH", "\tI")
 
 print("Backslash (\\)","\nForward Slash(/)")
+
+
+print(42+8)
+print("42"+"8")
+print("She said 'hi' and left")
+print("she said \"hi\" and left")
+
+
+print(""" This text
+takes up several
+lines.""")
+
+print("Hello"+"World")
+
+print("Hello"+" "+"World")
+
+
+print("Ha" *3)
+print("=" *20)
+
+print("Python"[0])
+
+print("Python"[5])
+
+print("Python"[-1])
+print("Python"[-2])
+
+print("Python"[0:3])
+print("Python"[2:5])
+print("Python"[:4])
+print("Python"[2:])
+print("document.pdf"[-3:])
+
+print(len("Python"))
+
+print(len("Hello World"))
+print(len(""))
+print(len(" "))
