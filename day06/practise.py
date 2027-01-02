@@ -92,3 +92,7 @@ print(len("Hello World"))
 print(len(""))
 print(len(" "))
 print("Hello World")
+
+print(input("What are you learning today? "))
+print(input("Where are you from? "))
+print(input("What is your name? ")+" "+input("What is your Surname? "))
